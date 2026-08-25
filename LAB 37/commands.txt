@@ -1,0 +1,78 @@
+🔧 R1 CONFIGURATION 
+Interface Configuration
+
+enable
+configure terminal
+
+interface gigabitEthernet 0/0
+ip address 10.10.10.1 255.255.255.252
+no shutdown
+exit
+
+interface gigabitEthernet 0/1
+ip address 192.168.10.1 255.255.255.0
+no shutdown
+exit
+
+RIPv2 Configuration
+router rip
+version 2
+no auto-summary
+network 192.168.10.0
+network 10.10.10.0
+exit
+-------------------------------------------------
+
+🔧 R2 Configuration
+Interface Configuration
+enable
+configure terminal
+
+interface gigabitEthernet 0/0
+ip address 10.10.10.2 255.255.255.252
+no shutdown
+exit
+
+interface gigabitEthernet 0/1
+ip address 20.20.20.1 255.255.255.252
+no shutdown
+exit
+
+RIPv2 Configuration
+router rip
+version 2
+no auto-summary
+network 10.10.10.0
+network 20.20.20.0
+exit
+---------------------------------------------------------
+
+🔧 R3 Configuration
+Interface Configuration
+enable
+configure terminal
+
+interface gigabitEthernet 0/0
+ip address 20.20.20.2 255.255.255.252
+no shutdown
+exit
+
+interface gigabitEthernet 0/1
+ip address 192.168.20.1 255.255.255.0
+no shutdown
+exit
+
+RIPv2 Configuration
+router rip
+version 2
+no auto-summary
+network 20.20.20.0
+network 192.168.20.0
+exit
+
+🧪 Connectivity Testing
+FROM PC0:
+ping 192.168.20.10
+
+🛣️ Traceroute Test
+tracert 192.168.20.30
