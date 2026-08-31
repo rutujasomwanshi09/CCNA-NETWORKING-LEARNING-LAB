@@ -109,99 +109,7 @@ Currently, **<!-- COMPLETED_LABS -->43
 
 ---
 
-# 📚 TOPICS COVERED
 
-## 🔹 1. Switching Fundamentals
-
-- Basic Switch Configuration
-- Cisco 2960 Switch
-- Basic IOS Commands
-- VLAN Configuration
-- Access Ports
-- Trunk Ports
-- Native VLAN
-- Allowed / Denied VLANs
-- VTP
-
----
-
-## 🔹 2. Layer 2 Security
-
-- Port Security
-- Unused Port Security
-- DHCP Snooping
-- Dynamic ARP Inspection
-- IP Source Guard
-- VLAN Hopping Prevention
-- Switchport Nonegotiate
-- CDP Security
-
----
-
-## 🔹 3. Spanning Tree Protocol
-
-- STP
-- PortFast
-- BPDU Guard
-- Root Guard
-- STP Security
-
----
-
-## 🔹 4. Remote Device Management
-
-- Telnet
-- SSH
-- VTY Configuration
-- VTY Access Control
-- Secure Remote Management
-
----
-
-## 🔹 5. EtherChannel
-
-- PAgP
-- LACP
-- Manual EtherChannel
-- Layer 3 EtherChannel
-- EtherChannel Verification
-
----
-
-## 🔹 6. Layer 3 Switching
-
-- Multilayer Switch
-- SVI
-- Inter-VLAN Routing
-- Layer 3 EtherChannel
-- IP Routing on L3 Switch
-
----
-
-## 🔹 7. Routing
-
-- Basic Router Configuration
-- Connecting Multiple Networks
-- Static Routing
-- Floating Static Routing
-- Backup Routes
-- Router-on-a-Stick
-- Inter-VLAN Routing
-
----
-
-## 🔹 8. DHCP & Network Services
-
-- DHCP Server on Router
-- DHCP Server on Multilayer Switch
-- DHCP Relay Agent
-- IP Helper Address
-- DNS Server
-- Web Server
-- Email Server
-- FTP Server
-
----
 
 # 🧪 PRACTICAL APPROACH
 
@@ -246,16 +154,20 @@ CCNA-NETWORKING-LEARNING-LAB/
 │   ├── README.md
 │   ├── commands.txt
 │   └── topology.png
+    └── topology.pkt
+
 │
 ├── LAB 02/
 │   ├── README.md
 │   ├── commands.txt
 │   └── topology.png
+    └── topology.pkt   
 │
 ├── LAB 03/
 │   ├── README.md
 │   ├── commands.txt
 │   └── topology.png
+    └── topology.pkt
 │
 ├── ...
 │
@@ -263,6 +175,7 @@ CCNA-NETWORKING-LEARNING-LAB/
 │   ├── README.md
 │   ├── commands.txt
 │   └── topology.png
+    └── topology.pkt
 │
 └── LAB 36/
     └── ...
@@ -289,7 +202,7 @@ Each lab README contains:
 
 | Section | Details |
 |---|---|
-| 🎯 Objective | Lab ka purpose |
+| 🎯 Objective | Lab purpose |
 | 🗺️ Topology | Network topology |
 | 🌐 IP Addressing | IP addresses & networks |
 | 🔌 Interfaces | Device interfaces |
@@ -304,7 +217,6 @@ Each lab README contains:
 
 # 💻 COMMANDS.TXT FORMAT
 
-Commands ko device-wise organize kiya gaya hai.
 
 ```text
 
@@ -323,7 +235,6 @@ end
 write memory
 ```
 
-> 💡 Is format se clearly pata chalta hai ki **kaunsi command kis device par configure ki gayi hai aur uska purpose kya hai.**
 
 ---
 
@@ -423,7 +334,7 @@ Snooping
 |---|---:|:---:|
 | 🥉 Beginner | 10 | ✅ Completed |
 | 🥈 Foundation | 25 | ✅ Completed |
-| 🥇 Current | 35 | ✅ Completed |
+| 🥇 Current | 37 | ✅ Completed |
 | 🚀 Intermediate | 50 | ⏳ In Progress |
 | 🔥 Advanced | 65 | ⏳ Pending |
 | 🏆 Final | 75 | ⏳ Pending |
@@ -475,7 +386,7 @@ This repository also serves as my **practical networking portfolio**.
 ╠══════════════════════════════════════════════╣
 ║                                              ║
 ║   🎯 Total Labs       : 75                   ║
-║   ✅ Completed        : 35                   ║
+║   ✅ Completed        : 37                   ║
 ║   ⏳ Remaining        : 40                   ║
 ║   📈 Progress         : 46.67%               ║
 ║   📚 Status           : IN PROGRESS 🚀      ║
@@ -491,6 +402,6 @@ This repository also serves as my **practical networking portfolio**.
 
 ### Learn → Configure → Test → Troubleshoot → Document → Repeat 🔥
 
-**35 Labs Completed | 40 Labs Remaining | 75 Labs Target**
+**37 Labs Completed | 40 Labs Remaining | 75 Labs Target**
 
 **#CCNA #Networking #Cisco #PacketTracer #Routing #Switching #NetworkSecurity**
