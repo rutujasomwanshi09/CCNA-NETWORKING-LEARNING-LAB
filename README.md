@@ -87,6 +87,7 @@ Currently, **<!-- COMPLETED_LABS -->43
 | 33 | DHCP Relay Agent on Multilayer Switch — IP Helper | ✅ |
 | 34 | Static Routing Configuration | ✅ |
 | 35 | Floating Static Routing — Backup Route | ✅ |
+| 36 | DEFAULT STATIC ROUTING WITH BACKUP ROUTE | ✅ |
 
 <!-- LAB_TABLE_END -->
 
