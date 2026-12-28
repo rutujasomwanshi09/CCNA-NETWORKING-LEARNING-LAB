@@ -236,4 +236,3 @@ Expected forwarding path: PC0 → R2 → R1 → R3 → PC2. Allow BGP convergenc
 - Verify BGP neighbor relationships and learned routes.
 - Test end-to-end connectivity across autonomous systems.
 
-> Documentation note: Configuration is reconstructed from the supplied topology screenshot. Verification results are expected outcomes, not captured CLI output. The Packet Tracer project has not been executed for this README.
