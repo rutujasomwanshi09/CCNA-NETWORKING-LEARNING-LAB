@@ -8,9 +8,9 @@
 | 📌 Metric | 📈 Status |
 |---|---:|
 | 🎯 Total Labs | 75 |
-| ✅ Completed Labs | <!-- COMPLETED_LABS -->46
-| ⏳ Remaining Labs | <!-- REMAINING_LABS -->29
-| 📊 Progress | <!-- PROGRESS_PERCENT -->61%
+| ✅ Completed Labs | <!-- COMPLETED_LABS -->47
+| ⏳ Remaining Labs | <!-- REMAINING_LABS -->28
+| 📊 Progress | <!-- PROGRESS_PERCENT -->62%
 
 
 **Cisco Packet Tracer | Networking | Routing | Switching | Network Security**
@@ -24,19 +24,19 @@
 | 📌 Metric | 📊 Progress |
 |---|---:|
 | 🎯 Total Labs | **75** |
-| ✅ Completed Labs | **<!-- COMPLETED_LABS -->46
-| ⏳ Remaining Labs | **<!-- REMAINING_LABS -->29
-| 📈 Overall Progress | **<!-- PROGRESS_PERCENT -->61%
+| ✅ Completed Labs | **<!-- COMPLETED_LABS -->47
+| ⏳ Remaining Labs | **<!-- REMAINING_LABS -->28
+| 📈 Overall Progress | **<!-- PROGRESS_PERCENT -->62%
 | 💻 Platform | **Cisco Packet Tracer** |
 | 📚 Course Status | **In Progress 🚀** |
 
 ### 🔥 Overall Progress
 
-**<!-- COMPLETED_LABS -->46
+**<!-- COMPLETED_LABS -->47
 
 <!-- PROGRESS_BAR -->
 
-### 📈 <!-- PROGRESS_PERCENT -->61%
+### 📈 <!-- PROGRESS_PERCENT -->62%
 
 > 🎯 **Current Position:** Lab <!-- CURRENT_LAB -->35  
 > 🚀 **Next Target:** Lab <!-- NEXT_LAB -->36  
@@ -46,7 +46,7 @@
 
 # 🗂️ COMPLETED LABS
 
-Currently, **<!-- COMPLETED_LABS -->46
+Currently, **<!-- COMPLETED_LABS -->47
 
 <!-- LAB_TABLE_START -->
 
@@ -105,7 +105,7 @@ Currently, **<!-- COMPLETED_LABS -->46
 
 ### 🎯 Remaining
 
-**<!-- REMAINING_LABS -->29
+**<!-- REMAINING_LABS -->28
 
 <!-- PROGRESS_BAR_DETAILED -->
 
