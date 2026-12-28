@@ -89,7 +89,9 @@ Currently, **<!-- COMPLETED_LABS -->45
 | 35 | Floating Static Routing — Backup Route | ✅ |
 | 36 | Default Static Routing With Backup Route | ✅ |
 | 37 | RIP v2 Dynamic Routing Lab | ✅ |
-
+| 38 | EIGRP ROUTING PROTOCOLS CONFIGURATION | ✅ |
+| 39 | OSPF CONFIGURATION USING CISCO PACKET TRACER | ✅ |
+| 40 | MULTI-AREA OSPF CONFIGURATION | ✅ |
 <!-- LAB_TABLE_END -->
 
 ---
