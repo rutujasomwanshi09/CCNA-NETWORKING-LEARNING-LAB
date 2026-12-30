@@ -71,6 +71,7 @@ Click the lab number to open its documentation. Lab topics are displayed as plai
 | [42](./LAB%2042/README.md) | Standard ACL configuration | ✅ |
 | [43](./LAB%2043/README.md) | Extended ACL configuration | ✅ |
 | [44](./LAB%2044/README.md) | Configuring VTY Lines with ACL | ✅ |
+| [45](./LAB%2045/README.md) | Static NAT Configuration | ✅ |
 <!-- LAB_TABLE_END -->
 
 ## Technical skills covered
