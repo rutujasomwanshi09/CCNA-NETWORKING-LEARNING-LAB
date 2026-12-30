@@ -9,9 +9,9 @@ Hands-on networking portfolio documenting Cisco IOS configuration, routing, swit
 | Metric | Status |
 |---|---:|
 | Total labs | 75 |
-| Completed labs | <!-- COMPLETED_LABS -->47
-| Remaining labs | <!-- REMAINING_LABS -->28
-| Overall progress | <!-- PROGRESS_PERCENT -->62%
+| Completed labs | <!-- COMPLETED_LABS -->48
+| Remaining labs | <!-- REMAINING_LABS -->27
+| Overall progress | <!-- PROGRESS_PERCENT -->64%
 
 <!-- PROGRESS_BAR -->
 ![Progress](https://progress-bar.xyz/55/?title=Progress&width=400&color=238636)
@@ -68,6 +68,7 @@ Click the lab number to open its documentation. Lab topics are displayed as plai
 | [39](./LAB%2039/README.md) | Single-Area OSPF | ✅ |
 | [40](./LAB%2040/README.md) | Multi-Area OSPF | ✅ |
 | [41](./LAB%2041/README.md) | Border Gateway Protocol (BGP) | ✅ |
+| [42](./LAB%2042/README.md) | Standard ACL configuration | ✅ |
 <!-- LAB_TABLE_END -->
 
 ## Technical skills covered
