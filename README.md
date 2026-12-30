@@ -16,8 +16,8 @@ Hands-on networking portfolio documenting Cisco IOS configuration, routing, swit
 <!-- PROGRESS_BAR -->
 ![Progress](https://progress-bar.xyz/55/?title=Progress&width=400&color=238636)
 
-> **Current lab:** Lab <!-- CURRENT_LAB -->41  
-> **Next lab:** Lab <!-- NEXT_LAB -->42
+> **Current lab:** Lab <!-- CURRENT_LAB -->45  
+> **Next lab:** Lab <!-- NEXT_LAB -->46
 
 ## Lab index
 
@@ -69,6 +69,8 @@ Click the lab number to open its documentation. Lab topics are displayed as plai
 | [40](./LAB%2040/README.md) | Multi-Area OSPF | ✅ |
 | [41](./LAB%2041/README.md) | Border Gateway Protocol (BGP) | ✅ |
 | [42](./LAB%2042/README.md) | Standard ACL configuration | ✅ |
+| [43](./LAB%2043/README.md) | Extended ACL configuration | ✅ |
+| [44](./LAB%2044/README.md) | Configuring VTY Lines with ACL | ✅ |
 <!-- LAB_TABLE_END -->
 
 ## Technical skills covered
