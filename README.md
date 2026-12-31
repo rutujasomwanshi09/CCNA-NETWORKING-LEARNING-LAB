@@ -9,9 +9,9 @@ Hands-on networking portfolio documenting Cisco IOS configuration, routing, swit
 | Metric | Status |
 |---|---:|
 | Total labs | 75 |
-| Completed labs | <!-- COMPLETED_LABS -->47
-| Remaining labs | <!-- REMAINING_LABS -->28
-| Overall progress | <!-- PROGRESS_PERCENT -->62.67%
+| Completed labs | <!-- COMPLETED_LABS -->48
+| Remaining labs | <!-- REMAINING_LABS -->27
+| Overall progress | <!-- PROGRESS_PERCENT -->64.00%
 
 <!-- PROGRESS_BAR -->████████████░░░░░░░░
 ![Progress](https://progress-bar.xyz/55/?title=Progress&width=400&color=238636)
@@ -69,6 +69,7 @@ Click the lab number to open its documentation. Lab topics are displayed as plai
 | [43](./LAB%2043/README.md) | Extended ACL Configuration | ✅ |
 | [44](./LAB%2044/README.md) | Configuring VTY Lines with Access Control List | ✅ |
 | [45](./LAB%2045/README.md) | Static NAT Configuration on Cisco Router | ✅ |
+| [46](./LAB%2046/README.md) | Configuring Dynamic NAT on Cisco Router | ✅ |
 | [67](./LAB%2067/README.md) | Cisco ASA Firewall Basic Configuration | ✅ |
 | [68](./LAB%2068/README.md) | Cisco ASA Firewall DHCP Configuration | ✅ |
 | [70](./LAB%2070/README.md) | Cisco ASA Firewall OSPF + Static Routing Configuration | ✅ |
