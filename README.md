@@ -9,15 +9,15 @@ Hands-on networking portfolio documenting Cisco IOS configuration, routing, swit
 | Metric | Status |
 |---|---:|
 | Total labs | 75 |
-| Completed labs | <!-- COMPLETED_LABS -->48
-| Remaining labs | <!-- REMAINING_LABS -->27
-| Overall progress | <!-- PROGRESS_PERCENT -->64%
+| Completed labs | <!-- COMPLETED_LABS -->47
+| Remaining labs | <!-- REMAINING_LABS -->28
+| Overall progress | <!-- PROGRESS_PERCENT -->62.67%
 
-<!-- PROGRESS_BAR -->
+<!-- PROGRESS_BAR -->████████████░░░░░░░░
 ![Progress](https://progress-bar.xyz/55/?title=Progress&width=400&color=238636)
 
-> **Current lab:** Lab <!-- CURRENT_LAB -->45  
-> **Next lab:** Lab <!-- NEXT_LAB -->46
+> **Current lab:** Lab <!-- CURRENT_LAB -->72  
+> **Next lab:** Lab <!-- NEXT_LAB -->33
 
 ## Lab index
 
@@ -27,51 +27,54 @@ Click the lab number to open its documentation. Lab topics are displayed as plai
 
 | Lab No. | Lab Topic | Status |
 |---:|---|:---:|
-| [01](./LAB%2001/README.md) | Basic Switch Configuration — Cisco 2960-24TT | ✅ |
-| [02](./LAB%2002/README.md) | Basic Router Configuration — Cisco 2911 | ✅ |
-| [03](./LAB%2003/README.md) | VLAN Configuration | ✅ |
-| [04](./LAB%2004/README.md) | VLAN Trunking Protocol (VTP) | ✅ |
-| [05](./LAB%2005/README.md) | Trunk Allowed / Denied VLANs | ✅ |
-| [06](./LAB%2006/README.md) | 802.1Q Native VLAN Configuration | ✅ |
-| [07](./LAB%2007/README.md) | Remote Access using Telnet | ✅ |
-| [08](./LAB%2008/README.md) | Remote Access using SSH | ✅ |
-| [09](./LAB%2009/README.md) | EtherChannel using PAgP | ✅ |
-| [10](./LAB%2010/README.md) | EtherChannel using LACP | ✅ |
-| [11](./LAB%2011/README.md) | Manual EtherChannel Configuration | ✅ |
-| [12](./LAB%2012/README.md) | Securing Unused Switch Ports | ✅ |
-| [13](./LAB%2013/README.md) | STP PortFast, BPDU Guard & Root Guard | ✅ |
-| [14](./LAB%2014/README.md) | VLAN Hopping Attack Prevention | ✅ |
-| [15](./LAB%2015/README.md) | DHCP Snooping | ✅ |
-| [16](./LAB%2016/README.md) | IP Source Guard, DAI & DHCP Snooping | ✅ |
-| [17](./LAB%2017/README.md) | Port Security | ✅ |
-| [18](./LAB%2018/README.md) | ACL for VTY Interface | ✅ |
-| [19](./LAB%2019/README.md) | Layer 3 Switch Overview | ✅ |
-| [20](./LAB%2020/README.md) | Layer 3 EtherChannel — PAgP / LACP / On | ✅ |
-| [21](./LAB%2021/README.md) | Connecting Multiple Networks using a Router | ✅ |
-| [22](./LAB%2022/README.md) | Telnet Configuration on Router | ✅ |
-| [23](./LAB%2023/README.md) | SSH Configuration on Router | ✅ |
-| [24](./LAB%2024/README.md) | Inter-VLAN Routing — Router-on-a-Stick | ✅ |
-| [25](./LAB%2025/README.md) | Inter-VLAN Routing — Multilayer Switch SVI | ✅ |
-| [26](./LAB%2026/README.md) | DHCP Server on Router | ✅ |
-| [27](./LAB%2027/README.md) | DHCP Server on Multilayer Switch | ✅ |
-| [28](./LAB%2028/README.md) | Inter-VLAN Routing + DHCP on Router | ✅ |
-| [29](./LAB%2029/README.md) | Inter-VLAN Routing + DHCP on L3 Switch | ✅ |
-| [30](./LAB%2030/README.md) | Dedicated DHCP, DNS & Web Servers | ✅ |
-| [31](./LAB%2031/README.md) | Email & FTP Server Configuration | ✅ |
-| [32](./LAB%2032/README.md) | DHCP Relay Agent on Router | ✅ |
-| [33](./LAB%2033/README.md) | DHCP Relay Agent on Multilayer Switch | ✅ |
-| [34](./LAB%2034/README.md) | Static Routing | ✅ |
-| [35](./LAB%2035/README.md) | Floating Static Routing — Backup Route | ✅ |
-| [36](./LAB%2036/README.md) | Default Static Routing with Backup Route | ✅ |
-| [37](./LAB%2037/README.md) | RIPv2 Dynamic Routing | ✅ |
-| [38](./LAB%2038/README.md) | EIGRP Routing Protocol | ✅ |
-| [39](./LAB%2039/README.md) | Single-Area OSPF | ✅ |
-| [40](./LAB%2040/README.md) | Multi-Area OSPF | ✅ |
-| [41](./LAB%2041/README.md) | Border Gateway Protocol (BGP) | ✅ |
-| [42](./LAB%2042/README.md) | Standard ACL configuration | ✅ |
-| [43](./LAB%2043/README.md) | Extended ACL configuration | ✅ |
-| [44](./LAB%2044/README.md) | Configuring VTY Lines with ACL | ✅ |
-| [45](./LAB%2045/README.md) | Static NAT Configuration | ✅ |
+| [01](./LAB%2001/README.md) | Basic Switch Configuration (2960-24TT) | ✅ |
+| [02](./LAB%2002/README.md) | 🖧 Router Basic Configuration Lab (Cisco Packet Tracer) | ✅ |
+| [03](./LAB%2003/README.md) | 🌐 VLAN Configuration using Cisco Packet Tracer | ✅ |
+| [04](./LAB%2004/README.md) | 🌐 VLAN Trunking Protocol (VTP) Configuration - Cisco Packet Tracer | ✅ |
+| [05](./LAB%2005/README.md) | 🔗 Trunk Allowed/Denied VLAN Configuration (Cisco Packet Tracer) | ✅ |
+| [06](./LAB%2006/README.md) | 🔗 802.1Q Trunk Native VLAN Configuration (Cisco Packet Tracer) | ✅ |
+| [07](./LAB%2007/README.md) | LAB 07 | ✅ |
+| [08](./LAB%2008/README.md) | LAB 08 | ✅ |
+| [09](./LAB%2009/README.md) | EtherChannel Configuration Using PAgP | ✅ |
+| [10](./LAB%2010/README.md) | 🔗 EtherChannel Configuration using LACP | ✅ |
+| [11](./LAB%2011/README.md) | EtherChannel Configuration (Manual Mode - ON) | ✅ |
+| [12](./LAB%2012/README.md) | Securing All Unused Ports in a Switch | ✅ |
+| [13](./LAB%2013/README.md) | STP Attack Prevention using PortFast, BPDU Guard and Root Guard | ✅ |
+| [14](./LAB%2014/README.md) | VLAN Hopping Attack Prevention Lab | ✅ |
+| [15](./LAB%2015/README.md) | DHCP Snooping Configuration Lab | ✅ |
+| [16](./LAB%2016/README.md) | IPSG + DAI + DHCP Snooping Security Lab | ✅ |
+| [17](./LAB%2017/README.md) | Port Security Configuration Lab | ✅ |
+| [18](./LAB%2018/README.md) | ACL for VTY Interface (SSH Access Control) | ✅ |
+| [19](./LAB%2019/README.md) | LAB 19 | ✅ |
+| [20](./LAB%2020/README.md) | Layer-3 EtherChannel Using PAgP / LACP / ON Mode | ✅ |
+| [21](./LAB%2021/README.md) | LAB 21 | ✅ |
+| [22](./LAB%2022/README.md) | TELNET Configuration on Router (Cisco Packet Tracer) | ✅ |
+| [23](./LAB%2023/README.md) | SSH Configuration on Cisco Router | ✅ |
+| [24](./LAB%2024/README.md) | Inter-VLAN Routing using Router-on-a-Stick | ✅ |
+| [25](./LAB%2025/README.md) | Inter-VLAN Routing using Multilayer Switch (SVI) | ✅ |
+| [26](./LAB%2026/README.md) | DHCP Server Configuration on Router (Cisco Packet Tracer) | ✅ |
+| [27](./LAB%2027/README.md) | Configuring DHCP Server on Multilayer Switch | ✅ |
+| [28](./LAB%2028/README.md) | Inter-VLAN Routing with DHCP Server on Router | ✅ |
+| [29](./LAB%2029/README.md) | Inter-VLAN Routing + DHCP Server on Layer 3 Switch | ✅ |
+| [30](./LAB%2030/README.md) | Dedicated DHCP, DNS, and Web Server Configuration | ✅ |
+| [31](./LAB%2031/README.md) | README.md | ✅ |
+| [32](./LAB%2032/README.md) | README.md | ✅ |
+| [34](./LAB%2034/README.md) | STATIC ROUTING CONFIGURATION | ✅ |
+| [37](./LAB%2037/README.md) | 🔄 RIP v2 Dynamic Routing Lab | ✅ |
+| [38](./LAB%2038/README.md) | EIGRP Routing Protocol Configuration | ✅ |
+| [39](./LAB%2039/README.md) | OSPF Configuration Using Cisco Packet Tracer | ✅ |
+| [40](./LAB%2040/README.md) | Multi-Area OSPF Configuration Using Cisco Packet Tracer | ✅ |
+| [41](./LAB%2041/README.md) | Border Gateway Protocol (BGP) Configuration | ✅ |
+| [42](./LAB%2042/README.md) | Standard ACL Configuration | ✅ |
+| [43](./LAB%2043/README.md) | Extended ACL Configuration | ✅ |
+| [44](./LAB%2044/README.md) | Configuring VTY Lines with Access Control List | ✅ |
+| [45](./LAB%2045/README.md) | Static NAT Configuration on Cisco Router | ✅ |
+| [67](./LAB%2067/README.md) | Cisco ASA Firewall Basic Configuration | ✅ |
+| [68](./LAB%2068/README.md) | Cisco ASA Firewall DHCP Configuration | ✅ |
+| [70](./LAB%2070/README.md) | Cisco ASA Firewall OSPF + Static Routing Configuration | ✅ |
+| [71](./LAB%2071/README.md) | Cisco ASA Firewall Policy Configuration | ✅ |
+| [72](./LAB%2072/README.md) | Cisco ASA Firewall Advanced Policy Configuration | ✅ |
+
 <!-- LAB_TABLE_END -->
 
 ## Technical skills covered

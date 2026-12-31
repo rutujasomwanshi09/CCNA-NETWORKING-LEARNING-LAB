@@ -1,49 +1,171 @@
+
 name: Update CCNA Progress
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ccna-progress-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   update-progress:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
+    timeout-minutes: 5
 
     steps:
-
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Calculate CCNA progress
+      - name: Update CCNA README
         shell: bash
         run: |
+          python3 <<'PYTHON'
+          import re
+          from pathlib import Path
+          from urllib.parse import quote
 
-          TOTAL_LABS=75
+          TOTAL = 75
+          labs = {}
 
-          COMPLETED_LABS=$(find . -maxdepth 1 -type d -name "LAB *" | wc -l)
+          for folder in Path(".").iterdir():
+              if not folder.is_dir():
+                  continue
 
-          REMAINING_LABS=$((TOTAL_LABS - COMPLETED_LABS))
+              match = re.match(
+                  r"^LAB\s+(\d+)(?:\D.*)?$",
+                  folder.name,
+                  re.IGNORECASE
+              )
 
-          PROGRESS=$((COMPLETED_LABS * 100 / TOTAL_LABS))
+              if not match:
+                  continue
 
-          echo "Completed Labs: $COMPLETED_LABS"
-          echo "Remaining Labs: $REMAINING_LABS"
-          echo "Progress: $PROGRESS%"
+              number = int(match.group(1))
+              readme = folder / "README.md"
 
-          sed -i "s/<!-- COMPLETED_LABS -->.*/<!-- COMPLETED_LABS -->$COMPLETED_LABS/" README.md
-          sed -i "s/<!-- REMAINING_LABS -->.*/<!-- REMAINING_LABS -->$REMAINING_LABS/" README.md
-          sed -i "s/<!-- PROGRESS_PERCENT -->.*/<!-- PROGRESS_PERCENT -->$PROGRESS%/" README.md
+              if not 1 <= number <= TOTAL:
+                  continue
+
+              if not readme.is_file():
+                  continue
+
+              content = readme.read_text(encoding="utf-8")
+
+              heading = re.search(
+                  r"^#\s+(.+)$",
+                  content,
+                  re.MULTILINE
+              )
+
+              topic = heading.group(1) if heading else folder.name
+
+              topic = re.sub(
+                  r"^.*?\bLab\s*0*\d+\s*[-–—:]*\s*",
+                  "",
+                  topic,
+                  flags=re.IGNORECASE
+              ).strip()
+
+              topic = topic.replace("|", r"\|")
+
+              if not topic:
+                  topic = folder.name
+
+              link = quote(folder.name) + "/README.md"
+              labs[number] = (topic, link)
+
+          completed = len(labs)
+          remaining = TOTAL - completed
+          progress = completed * 100 / TOTAL
+
+          current = max(labs, default=0)
+
+          next_lab = next(
+              (n for n in range(1, TOTAL + 1)
+               if n not in labs),
+              None
+          )
+
+          next_text = str(next_lab) if next_lab else "Complete"
+
+          filled = int(completed * 20 / TOTAL)
+          bar = "█" * filled + "░" * (20 - filled)
+
+          path = Path("README.md")
+          text = path.read_text(encoding="utf-8")
+
+          values = {
+              "COMPLETED_LABS": str(completed),
+              "REMAINING_LABS": str(remaining),
+              "PROGRESS_PERCENT": f"{progress:.2f}%",
+              "CURRENT_LAB": str(current),
+              "NEXT_LAB": next_text,
+          }
+
+          for marker, value in values.items():
+              text = re.sub(
+                  rf"(<!-- {marker} -->)\s*\d+(?:\.\d+)?%?",
+                  lambda m: m.group(1) + value,
+                  text
+              )
+
+          rows = [
+              "| Lab No. | Lab Topic | Status |",
+              "|---:|---|:---:|"
+          ]
+
+          for number, (topic, link) in sorted(labs.items()):
+              rows.append(
+                  f"| [{number:02d}](./{link}) | {topic} | ✅ |"
+              )
+
+          table = "\n".join(rows)
+
+          text = re.sub(
+              r"<!-- LAB_TABLE_START -->.*?<!-- LAB_TABLE_END -->",
+              lambda m: (
+                  "<!-- LAB_TABLE_START -->\n\n"
+                  + table
+                  + "\n\n<!-- LAB_TABLE_END -->"
+              ),
+              text,
+              flags=re.DOTALL
+          )
+
+          text = re.sub(
+              r"<!-- PROGRESS_BAR -->[█░]*",
+              "<!-- PROGRESS_BAR -->" + bar,
+              text
+          )
+
+          path.write_text(text, encoding="utf-8")
+
+          print(f"Total Labs: {TOTAL}")
+          print(f"Completed Labs: {completed}")
+          print(f"Remaining Labs: {remaining}")
+          print(f"Progress: {progress:.2f}%")
+          print(f"Current Lab: {current}")
+          print(f"Next Lab: {next_text}")
+          PYTHON
 
       - name: Commit updated README
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add README.md
 
-          git diff --cached --quiet || git commit -m "docs: update CCNA progress"
-
-          git push
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
+          else
+            git commit -m "docs: automatically update CCNA progress"
+            git push
+          fi
